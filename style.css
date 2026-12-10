@@ -152,3 +152,29 @@ h2{font-size:clamp(3.2rem,6.5vw,6.35rem)}
 .film-viewer-actions span{font-size:.78rem;color:var(--red)}
 #viewerFilm[hidden],#viewerImage[hidden],.film-viewer-actions[hidden]{display:none!important}
 @media(max-width:640px){.film-heading{letter-spacing:.05em}.film-heading .small-label{font-size:.7rem}.rhode-film figcaption{font-size:1.15rem}.film-viewer-actions{gap:8px}.film-viewer-actions .button{font-size:.8rem;padding:8px 12px}}
+
+/* Featured professional credentials — a dedicated Red Room editorial spread. */
+.credentials{background:var(--dark-red);color:var(--paper);position:relative}
+.credentials-kicker{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #f5efe169;padding-bottom:14px;font-size:.75rem;letter-spacing:.14em;font-weight:700}
+.credentials-heading{display:grid;grid-template-columns:1.4fr .6fr;align-items:end;gap:36px;margin:26px 0 36px}
+.credentials-heading h2{color:var(--paper);margin:0 0 13px;font-size:clamp(3.5rem,7.4vw,7.4rem)}
+.credentials-subtitle{font-size:1rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.credentials-heading>p{font-size:1rem;color:#f5efe1d9;padding-bottom:4px}
+.credentials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.credential-card{display:flex;flex-direction:column;min-width:0;background:var(--paper);color:var(--ink);padding:clamp(14px,2vw,26px);box-shadow:5px 5px 0 #4b121b77}
+.credential-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--dark-red);font-size:.67rem;letter-spacing:.085em;font-weight:700;margin-bottom:14px}
+.credential-meta span:last-child{white-space:nowrap}
+.credential-image{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1.36;border:1px solid #d6c9b5;background:var(--ivory);padding:12px;overflow:hidden}
+.credential-image img{width:100%;height:100%;min-height:0;object-fit:contain;transition:transform .25s}
+.credential-image:hover img{transform:scale(1.025)}
+.credential-enlarge{position:absolute;right:8px;bottom:8px;background:var(--dark-red);color:var(--paper);width:30px;height:30px;display:grid;place-items:center;font-size:1rem}
+.credential-copy{display:flex;flex-direction:column;flex:1;padding-top:22px}
+.credential-issuer{font-size:.75rem;color:var(--dark-red);font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.credential-copy h3{font:700 clamp(1.4rem,2.25vw,2.2rem)/1.13 Editorial,Arial,sans-serif;color:var(--ink);letter-spacing:-.045em;margin:8px 0 12px}
+.credential-copy p{font-size:.93rem;line-height:1.55;margin-bottom:22px}
+.credential-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:9px;border-top:1px solid var(--line);padding-top:13px;margin-top:auto;font-size:.75rem;color:#5a4d42}
+.credential-bottom a,.credential-bottom button{color:var(--dark-red);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.credential-bottom button{border:0;background:none;padding:0;font-size:inherit}
+.credential-image:focus-visible,.credential-bottom button:focus-visible,.credential-bottom a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media(max-width:760px){.credentials-heading{grid-template-columns:1fr;gap:14px;margin-bottom:24px}.credentials-grid{grid-template-columns:1fr;gap:20px}.credentials-kicker{font-size:.63rem;letter-spacing:.07em}.credential-card{padding:16px}.credential-image{padding:8px}.credential-copy{padding-top:17px}}
+@media(max-width:640px){.nav nav{gap:6px;font-size:.73rem}}
